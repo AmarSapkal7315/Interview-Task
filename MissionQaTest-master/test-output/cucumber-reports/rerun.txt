@@ -1,0 +1,1 @@
+src/test/java/SampleTest.feature:3 src/test/java/UI-Test.feature:4 src/test/java/API-Test.feature:4:10:17:29:30:33:39:47
